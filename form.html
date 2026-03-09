@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- data list -->
+     selecione um browser:
+    <input list="browser">
+    <datalist id="browser">
+        <option value="Edge">
+        <option value="Firefox">
+        <option value="Chrome">
+        <option value="safari">
+    </datalist>
+    <br>
+    <hr>
+    <label for="">informe sua sugestão:</label>
+    <textarea name="txtSugestão" id="sugestao" rows="4" cols="50">
+        minha sugestão é continuar...
+    </textarea>
+    <br><hr>
+    <label for="nome"></label>
+    <input type="text" name="txtnome" id="nome" placeholder="Digite seu nome seu animal:" autofocus required maxlength="50">
+
+    <br>
+    <label for="quantidade">quantidade (entre 1 e 5)</label>
+    <input type="number" name="txtqtd" id="quantidade" min="1" max="5">
+    <br><hr>
+    <label for="dtNascimento">Data de nascimento</label>
+    <input type="date" name="txtData" id="DtNascimento" min="1999-12-12" max="2025-12-12"> 
+    <br><hr>
+    <label for="gora">Selecione a hora</label>
+    <input type="time" name="txthora" id="hora">
+    <br><hr>
+    <label for="formulario">preenchimento do formulario</label>
+    <progress id="formulario" value="32" max="100"></progress>
+    <br><hr>
+    <label for="cores">Selecione sua cor de macho</label>
+    <input type="color" name="txtcolor" id="cores" value="#FF0000"> 
+
+
+</body>
+</html>
